@@ -19,6 +19,8 @@ Welcome to the **PebbleAAPS** technical documentation hub! This directory contai
   - Expected data types (Integers, Strings, Byte Arrays).
   - Glucose unit handling (`mg/dL` vs `mmol/L`).
   - 36-point Glucose History Graph byte encoding.
+- **[`docs/eng/aaps_4_0_compatibility_audit.md`](eng/aaps_4_0_compatibility_audit.md)**
+  - AndroidAPS 4.0.0 & PebbleKit Android 2 compatibility audit.
 
 ### 3. 🎨 UI Layout & Design Blueprint
 - **[`docs/design/pebble_aaps_design_spec.md`](design/pebble_aaps_design_spec.md)**

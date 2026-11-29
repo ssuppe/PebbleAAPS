@@ -66,7 +66,7 @@ PebbleAAPS is engineered with a strict **decoupled 3-tier architecture** that se
 
 ### `src/c/pebble_watchface.c` (UI Shell & SDK Event Loop)
 - **Responsive Scaling**: Utilizes `pebble-scalable` macros (`scl_x()`, `scl_y()`, `scl_font()`) to automatically adapt layout coordinates across Emery (200x228), Basalt (144x168), Chalk (180x180), and Diorite (144x168 B&W).
-- **AppMessage Inbox Handling**: Parses incoming dictionary tuples and invokes `logic.c` updaters.
+- **AppMessage Inbox Handling**: Parses incoming dictionary tuples pushed from AndroidAPS via **PebbleKit Android 2** (`io.rebble.pebblekit2:client:1.3.2`) and invokes `logic.c` updaters. `package.json` declares `companionApp.android.apps = [{ "package": "info.nightscout.androidaps" }]` with `enableMultiJS: false` (no PKJS) so Core Devices' Pebble app `2.0.0` routes `onAppOpened` and telemetry directly to AndroidAPS.
 - **Dynamic Render Cycle**:
   - Updates text layer strings.
   - Swaps palette colors for trend arrow.

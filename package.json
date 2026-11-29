@@ -38,6 +38,16 @@
       "watchface": true,
       "appIcon": "APP_DEMO_ICON"
     },
+    "companionApp": {
+      "android": {
+        "url": "https://github.com/ssuppe/AndroidAPS-Pebble",
+        "apps": [
+          {
+            "package": "info.nightscout.androidaps"
+          }
+        ]
+      }
+    },
     "messageKeys": {
       "BG": 0,
       "TREND": 1,
